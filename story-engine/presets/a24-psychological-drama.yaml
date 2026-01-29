@@ -1,0 +1,61 @@
+# PRESET 3: A24-like Psychological Drama
+# Kafkaesque + Abrupt End
+
+# Core Configuration
+emotional_curve: kafkaesque
+curve_modifiers:
+  - abrupt-end
+  - mirage-solution
+
+studio_flavor: a24
+genre_mask: psychological-horror
+target_audience: mature
+runtime_minutes: 118
+
+# Story Elements
+theme: "The impossibility of escaping inherited trauma"
+stakes: "sanity, identity, and the cycle itself"
+ending_mode: "ambiguous - unclear if broken free or deeper trapped"
+
+# Protagonist
+protagonist_name: "Iris Harrow"
+protagonist_age: 34
+protagonist_role: "family estate liquidator"
+protagonist_flaw: "compulsive need to rationalize the irrational"
+protagonist_want: "to sell the estate and escape family history"
+protagonist_need: "to confront what her family actually did"
+protagonist_skills:
+  - "research and documentation"
+  - "emotional compartmentalization"
+  - "pattern recognition"
+
+# Antagonist
+antagonist_name: "The House"
+antagonist_force: "ancestral guilt manifested as spatial distortion"
+antagonist_type: "environmental/psychological"
+
+# Supporting Cast
+mentor_name: "Dr. Yun (therapist via phone - never seen)"
+ally_name: "Marcus (documentary filmmaker - may not be real)"
+
+# Twist Mechanics
+twist_mechanics:
+  - late-reframe
+  - dramatic-irony
+  - chekhov-gun
+
+# Visual Direction
+visual_keywords:
+  - "symmetrical compositions that become asymmetrical"
+  - "sickly green and blue palette"
+  - "natural light only"
+  - "long takes with creeping dread"
+  - "aspect ratio changes"
+
+# Safety Rails
+avoid_themes:
+  - "mental illness is supernatural"
+  - "ambiguity as cop-out for no meaning"
+  - "trauma tourism without purpose"
+
+seed: 1974

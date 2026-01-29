@@ -1,0 +1,21 @@
+{
+  "name": "ai-story-engine",
+  "version": "1.0.0",
+  "description": "Narrative Systems Engine for generating cinematic story outlines with emotional arcs, beat-sheets, and twist mechanics",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "generate": "node src/index.js",
+    "test": "node tests/test-generator.js",
+    "examples": "node examples/generate-all.js"
+  },
+  "keywords": ["storytelling", "narrative", "film", "screenplay", "AI", "generator"],
+  "author": "Narrative Systems Engineer",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

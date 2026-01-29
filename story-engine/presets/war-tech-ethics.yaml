@@ -1,0 +1,61 @@
+# PRESET 5: War-Tech Ethics Drama
+# Oedipus + Moral Injury
+
+# Core Configuration
+emotional_curve: oedipus
+curve_modifiers:
+  - mirage-solution
+  - late-reframe
+
+studio_flavor: universal
+genre_mask: drama
+target_audience: mature
+runtime_minutes: 128
+
+# Story Elements
+theme: "Innovation without wisdom - the ethical cost of technological advancement"
+stakes: "thousands of lives and the protagonist's moral integrity"
+ending_mode: "tragic recognition - protagonist's good intentions enabled atrocity"
+
+# Protagonist
+protagonist_name: "Dr. Adrian Wolfe"
+protagonist_age: 45
+protagonist_role: "AI ethics researcher turned military contractor"
+protagonist_flaw: "belief that he can control outcomes through pure intellect"
+protagonist_want: "to create AI that saves soldier lives"
+protagonist_need: "to accept limits of control and face complicity"
+protagonist_skills:
+  - "systems architecture"
+  - "ethical frameworks"
+  - "persuasive idealism"
+
+# Antagonist
+antagonist_name: "General Hawthorne"
+antagonist_force: "military-industrial complex that weaponizes good intentions"
+antagonist_type: "system that corrupts idealists"
+
+# Supporting Cast
+mentor_name: "Professor Yuki Sato (warned him years ago)"
+ally_name: "Lt. Sarah Kim (soldier who sees battlefield reality)"
+
+# Twist Mechanics
+twist_mechanics:
+  - false-victory
+  - late-reframe
+  - dramatic-irony
+
+# Visual Direction
+visual_keywords:
+  - "sterile labs vs. chaotic battlefields"
+  - "screens showing sanitized war vs. raw footage"
+  - "warm family scenes vs. cold decision rooms"
+  - "protagonist's face aging through film"
+
+# Safety Rails
+avoid_themes:
+  - "technology is inherently evil"
+  - "military is purely villainous"
+  - "one person can stop the machine"
+  - "martyrdom redeems all"
+
+seed: 1984

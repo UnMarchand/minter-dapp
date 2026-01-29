@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Story Generator Output",
+  "type": "object",
+  "required": [
+    "metadata",
+    "logline",
+    "themeStatement",
+    "characterBible",
+    "threeActOutline",
+    "beatByBeat",
+    "twistMap",
+    "sceneList",
+    "visualMotifs",
+    "safetyRails"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "generatedAt": { "type": "string", "format": "date-time" },
+        "seed": { "type": "integer" },
+        "emotionalCurve": { "type": "string" },
+        "curveModifiers": { "type": "array", "items": { "type": "string" } },
+        "studioFlavor": { "type": "string" },
+        "genre": { "type": "string" },
+        "runtime": { "type": "integer" },
+        "targetAudience": { "type": "string" }
+      }
+    },
+    "logline": {
+      "type": "string",
+      "description": "One-sentence story summary"
+    },
+    "themeStatement": {
+      "type": "string",
+      "description": "Thematic exploration statement"
+    },
+    "characterBible": {
+      "type": "object",
+      "properties": {
+        "protagonist": { "$ref": "#/definitions/character" },
+        "antagonist": { "$ref": "#/definitions/character" },
+        "mentor": { "$ref": "#/definitions/character" },
+        "ally": { "$ref": "#/definitions/character" }
+      }
+    },
+    "threeActOutline": {
+      "type": "object",
+      "properties": {
+        "act1": { "$ref": "#/definitions/act" },
+        "act2a": { "$ref": "#/definitions/act" },
+        "act2b": { "$ref": "#/definitions/act" },
+        "act3": { "$ref": "#/definitions/act" }
+      }
+    },
+    "beatByBeat": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "displayName": { "type": "string" },
+          "percentage": { "type": "number" },
+          "runtimeMinutes": { "type": "integer" },
+          "act": { "type": "integer" },
+          "emotionalValue": { "type": "number" },
+          "purpose": { "type": "string" },
+          "mustChange": { "type": "string" },
+          "storyContent": { "type": "string" },
+          "avoidCliches": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "twistMap": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string" },
+          "name": { "type": "string" },
+          "payoffBeat": { "type": "string" },
+          "setups": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string" },
+                "beat": { "type": "string" },
+                "description": { "type": "string" }
+              }
+            }
+          },
+          "payoffDescription": { "type": "string" }
+        }
+      }
+    },
+    "sceneList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sceneNumber": { "type": "integer" },
+          "percentage": { "type": "number" },
+          "runtimeMinutes": { "type": "integer" },
+          "location": { "type": "string" },
+          "timeOfDay": { "type": "string" },
+          "beat": { "type": "string" },
+          "purpose": { "type": "string" },
+          "conflict": { "type": "string" },
+          "emotionalValue": { "type": "number" },
+          "emotionalDelta": { "type": "number" },
+          "charactersPresent": { "type": "array", "items": { "type": "string" } },
+          "visualNote": { "type": "string" }
+        }
+      }
+    },
+    "visualMotifs": {
+      "type": "object",
+      "properties": {
+        "primary": { "type": "string" },
+        "secondary": { "type": "string" },
+        "colorPalette": { "type": "string" },
+        "recurringSymbols": { "type": "array", "items": { "type": "string" } },
+        "cinematicStyle": { "type": "string" },
+        "openingClosingMirror": { "type": "string" }
+      }
+    },
+    "safetyRails": {
+      "type": "object",
+      "properties": {
+        "avoidCliches": { "type": "array", "items": { "type": "string" } },
+        "characterMotivationChecks": { "type": "array", "items": { "type": "string" } },
+        "causeEffectLinks": { "type": "array", "items": { "type": "string" } },
+        "thematicCoherence": { "type": "array", "items": { "type": "string" } },
+        "twistIntegrity": { "type": "array", "items": { "type": "string" } },
+        "emotionalCurveAlignment": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "definitions": {
+    "character": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "age": { "type": "integer" },
+        "role": { "type": "string" },
+        "flaw": { "type": "string" },
+        "want": { "type": "string" },
+        "need": { "type": "string" },
+        "fear": { "type": "string" },
+        "strength": { "type": "string" },
+        "arc": { "type": "string" },
+        "visualSignature": { "type": "string" },
+        "type": { "type": "string" },
+        "motivation": { "type": "string" },
+        "method": { "type": "string" },
+        "connection": { "type": "string" },
+        "lesson": { "type": "string" },
+        "fate": { "type": "string" },
+        "contribution": { "type": "string" }
+      }
+    },
+    "act": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "percentage": { "type": "string" },
+        "purpose": { "type": "string" },
+        "emotionalJourney": { "type": "string" },
+        "keyBeats": { "type": "array", "items": { "type": "string" } },
+        "centralConflict": { "type": "string" },
+        "endState": { "type": "string" }
+      }
+    }
+  }
+}

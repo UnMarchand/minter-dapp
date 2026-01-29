@@ -1,0 +1,60 @@
+# PRESET 1: Pixar-like Family Sci-Fi
+# Man in a Hole + False Peak + Late Reframe
+
+# Core Configuration
+emotional_curve: man-in-hole
+curve_modifiers:
+  - false-peak
+  - late-reframe
+
+studio_flavor: pixar
+genre_mask: scifi
+target_audience: family
+runtime_minutes: 95
+
+# Story Elements
+theme: "The fear of being forgotten vs. the courage to let go"
+stakes: "the memory of everyone they've ever loved"
+ending_mode: "bittersweet triumph - transformed protagonist, acceptance of loss"
+
+# Protagonist
+protagonist_name: "Nira Chen"
+protagonist_age: 42
+protagonist_role: "memory architect"
+protagonist_flaw: "inability to let go of the past"
+protagonist_want: "to preserve every memory perfectly"
+protagonist_need: "to accept that forgetting is part of healing"
+protagonist_skills:
+  - "memory mapping"
+  - "emotional pattern recognition"
+  - "archive restoration"
+
+# Antagonist
+antagonist_name: "The Fade"
+antagonist_force: "entropy itself - memories naturally dissolving"
+antagonist_type: "abstract force given form"
+
+# Supporting Cast
+mentor_name: "Elder Kavi"
+ally_name: "Pixel (AI companion)"
+
+# Twist Mechanics
+twist_mechanics:
+  - false-victory
+  - late-reframe
+  - chekhov-gun
+
+# Visual Direction
+visual_keywords:
+  - "glowing memory orbs"
+  - "crystalline archive structures"
+  - "warm vs. cold color temperature for past vs. present"
+
+# Safety Rails
+avoid_themes:
+  - "death is always bad"
+  - "technology is the enemy"
+  - "parents know best"
+
+# Seed for determinism
+seed: 1138

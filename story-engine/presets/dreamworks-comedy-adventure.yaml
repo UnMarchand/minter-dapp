@@ -1,0 +1,59 @@
+# PRESET 2: DreamWorks-like Comedy Adventure
+# Icarus + Redemption Hack
+
+# Core Configuration
+emotional_curve: icarus
+curve_modifiers:
+  - false-peak
+  - double-dip
+
+studio_flavor: dreamworks
+genre_mask: comedy
+target_audience: general
+runtime_minutes: 102
+
+# Story Elements
+theme: "Hubris vs. genuine heroism - glory-seeking vs. service"
+stakes: "the kingdom and their own redemption"
+ending_mode: "redemption through humility - earns true respect by losing ego"
+
+# Protagonist
+protagonist_name: "Flynn Ryder" # archetypal name, not literal
+protagonist_age: 28
+protagonist_role: "arrogant sky-pirate turned reluctant hero"
+protagonist_flaw: "narcissism and glory-seeking"
+protagonist_want: "fame and legendary status"
+protagonist_need: "purpose beyond self-aggrandizement"
+protagonist_skills:
+  - "acrobatics"
+  - "quick wit"
+  - "improvisation"
+
+# Antagonist
+antagonist_name: "Admiral Ironwright"
+antagonist_force: "militaristic order that values obedience over individuality"
+antagonist_type: "lawful evil authority figure"
+
+# Supporting Cast
+mentor_name: "Old Barnaby (disgraced former hero)"
+ally_name: "Zippy (over-eager fan turned sidekick)"
+
+# Twist Mechanics
+twist_mechanics:
+  - false-victory
+  - midpoint-reversal
+  - dramatic-irony
+
+# Visual Direction
+visual_keywords:
+  - "floating sky islands"
+  - "exaggerated expressions"
+  - "dynamic camera swoops"
+  - "pop-art color pops"
+
+# Safety Rails
+avoid_themes:
+  - "romance fixes all problems"
+  - "authority is always wrong"
+
+seed: 2001

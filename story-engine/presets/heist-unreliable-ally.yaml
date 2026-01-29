@@ -1,0 +1,62 @@
+# PRESET 4: Heist with Double-Dip and Unreliable Ally
+# Riches to Rags to Riches + Double-Dip
+
+# Core Configuration
+emotional_curve: riches-to-rags-to-riches
+curve_modifiers:
+  - false-peak
+  - double-dip
+
+studio_flavor: universal
+genre_mask: thriller
+target_audience: general
+runtime_minutes: 115
+
+# Story Elements
+theme: "Trust as vulnerability vs. self-sufficiency as isolation"
+stakes: "freedom vs. prison, wealth vs. poverty, but really: connection vs. solitude"
+ending_mode: "earned triumph with loss - gets the score but loses the friend"
+
+# Protagonist
+protagonist_name: "Cassidy Vale"
+protagonist_age: 36
+protagonist_role: "elite safe-cracker turned informant turned freelancer"
+protagonist_flaw: "inability to trust anyone fully"
+protagonist_want: "the ultimate score that buys freedom"
+protagonist_need: "genuine partnership and trust"
+protagonist_skills:
+  - "mechanical intuition"
+  - "pressure resistance"
+  - "rapid calculation"
+
+# Antagonist
+antagonist_name: "Viktor Kross"
+antagonist_force: "crime syndicate boss who owns Cassidy's past debts"
+antagonist_type: "crime lord with personal vendetta"
+
+# Supporting Cast
+mentor_name: "Old Jimmy (retired forger, betrayed Cassidy once)"
+ally_name: "Reyna Ortiz (tech specialist with hidden agenda)"
+
+# Twist Mechanics
+twist_mechanics:
+  - false-victory
+  - midpoint-reversal
+  - dramatic-irony
+  - chekhov-gun
+
+# Visual Direction
+visual_keywords:
+  - "neon-noir aesthetic"
+  - "tight close-ups during cons"
+  - "overhead schematics"
+  - "color-coded team members"
+  - "clocks and timers prominent"
+
+# Safety Rails
+avoid_themes:
+  - "crime is glamorous"
+  - "betrayal without consequence"
+  - "genius plan works perfectly"
+
+seed: 1995

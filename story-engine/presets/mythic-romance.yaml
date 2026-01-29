@@ -1,0 +1,62 @@
+# PRESET 6: Mythic Romance with Bittersweet Twist
+# Cinderella + Late Reframe + Bittersweet
+
+# Core Configuration
+emotional_curve: cinderella
+curve_modifiers:
+  - false-peak
+  - late-reframe
+
+studio_flavor: universal
+genre_mask: romance
+target_audience: general
+runtime_minutes: 108
+
+# Story Elements
+theme: "True love as sacrifice vs. possession - what we give up to grow"
+stakes: "eternal love vs. mortality, immortality vs. humanity"
+ending_mode: "bittersweet transformation - gets love but at profound cost"
+
+# Protagonist
+protagonist_name: "Selene Thorne"
+protagonist_age: 29
+protagonist_role: "mortal folklorist researching vanishing myths"
+protagonist_flaw: "romanticizes stories while afraid of real intimacy"
+protagonist_want: "to prove myths are real and find transcendent love"
+protagonist_need: "to accept love's mortality and imperfection"
+protagonist_skills:
+  - "pattern recognition in stories"
+  - "linguistic analysis"
+  - "emotional perceptiveness"
+
+# Antagonist
+antagonist_name: "The Old Pact"
+antagonist_force: "ancient rules governing mortal-immortal contact"
+antagonist_type: "cosmic law with tragic consequences"
+
+# Supporting Cast
+mentor_name: "Grandmother Elara (knows more than she says)"
+ally_name: "Orion (immortal being cursed to forget)"
+
+# Twist Mechanics
+twist_mechanics:
+  - false-victory
+  - late-reframe
+  - chekhov-gun
+
+# Visual Direction
+visual_keywords:
+  - "fairy-tale meets reality"
+  - "golden hour magic"
+  - "mirrors and water reflections"
+  - "seasonal progression"
+  - "modern world with mythic intrusions"
+
+# Safety Rails
+avoid_themes:
+  - "toxic relationship as romantic"
+  - "love fixes all problems"
+  - "immortality is unambiguously good"
+  - "fate removes agency"
+
+seed: 1989

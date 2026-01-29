@@ -1,0 +1,895 @@
+{
+  "metadata": {
+    "generatedAt": "2026-01-29T11:20:00.726Z",
+    "seed": 1138,
+    "emotionalCurve": "man-in-hole",
+    "curveModifiers": [
+      "false-peak",
+      "late-reframe"
+    ],
+    "studioFlavor": "pixar",
+    "genre": "scifi",
+    "runtime": 95,
+    "targetAudience": "family"
+  },
+  "logline": "When a system failure, Nira Chen must prove their worth before entropy itself - memories naturally dissolving destroys everything, or lose the memory of everyone they've ever loved.",
+  "themeStatement": "A story about The fear of being forgotten vs. the courage to let go, exploring how inability to let go of the past prevents connection/growth/truth, and how transformation becomes possible through accepting help.",
+  "characterBible": {
+    "protagonist": {
+      "name": "Nira Chen",
+      "age": 42,
+      "role": "memory architect",
+      "flaw": "inability to let go of the past",
+      "want": "to preserve every memory perfectly",
+      "need": "to accept that forgetting is part of healing",
+      "fear": "abandonment",
+      "strength": "adaptability",
+      "arc": "Positive transformation - growth through adversity",
+      "visualSignature": "camera angle shifts for them"
+    },
+    "antagonist": {
+      "name": "The Fade",
+      "type": "entropy itself - memories naturally dissolving",
+      "motivation": "pursuing ideological purity",
+      "method": "exploiting protagonist's flaw",
+      "connection": "mirror of protagonist's path not taken",
+      "flaw": "obsession narrows vision",
+      "visualSignature": "camera angle shifts for them"
+    },
+    "mentor": {
+      "name": "Elder Kavi",
+      "role": "wise guide",
+      "lesson": "The key to overcoming inability to let go of the past is accepting imperfection",
+      "fate": "was projection/memory",
+      "visualSignature": "lighting changes when present"
+    },
+    "ally": {
+      "name": "Pixel (AI companion)",
+      "role": "comic relief",
+      "contribution": "provides technical skills protagonist lacks",
+      "arc": "sacrificial",
+      "visualSignature": "always wears specific color"
+    }
+  },
+  "threeActOutline": {
+    "act1": {
+      "name": "Setup & Departure",
+      "percentage": "0-25%",
+      "purpose": "Establish ordinary world, inciting incident, cross threshold",
+      "emotionalJourney": "0.50 → 0.30",
+      "keyBeats": [
+        "opening_image",
+        "setup",
+        "inciting_incident",
+        "debate",
+        "break_into_two"
+      ],
+      "centralConflict": "Protagonist's inability to let go of the past vs. necessity of change",
+      "endState": "Protagonist committed to goal, entered new world"
+    },
+    "act2a": {
+      "name": "Rising Action & Fun",
+      "percentage": "25-50%",
+      "purpose": "Promise of premise, learn rules, build to midpoint reversal",
+      "emotionalJourney": "0.30 → -0.90",
+      "keyBeats": [
+        "b_story",
+        "fun_and_games",
+        "midpoint"
+      ],
+      "centralConflict": "Protagonist's inadequate approach vs. escalating challenges",
+      "endState": "Major reversal, stakes raised, protagonist shifts reactive↔active"
+    },
+    "act2b": {
+      "name": "Complications & Descent",
+      "percentage": "50-75%",
+      "purpose": "Consequences intensify, flaw exposed, spiral to lowest point",
+      "emotionalJourney": "-0.90 → 0.20",
+      "keyBeats": [
+        "bad_guys_close_in",
+        "all_is_lost",
+        "dark_night"
+      ],
+      "centralConflict": "Protagonist's flaw-driven choices vs. consequences",
+      "endState": "Total defeat, symbolic death, protagonist at rock bottom"
+    },
+    "act3": {
+      "name": "Resolution & Transformation",
+      "percentage": "75-100%",
+      "purpose": "Synthesis, apply lesson, climax, new equilibrium",
+      "emotionalJourney": "0.20 → 1.00",
+      "keyBeats": [
+        "break_into_three",
+        "finale",
+        "final_image"
+      ],
+      "centralConflict": "Transformed protagonist vs. final obstacle requiring synthesis",
+      "endState": "bittersweet triumph - transformed protagonist, acceptance of loss"
+    }
+  },
+  "beatByBeat": [
+    {
+      "name": "opening_image",
+      "displayName": "Opening Image",
+      "percentage": 0,
+      "runtimeMinutes": 0,
+      "act": 1,
+      "emotionalValue": 0.5,
+      "purpose": "Visual snapshot of protagonist's world BEFORE the journey. Establishes tone, genre, and thesis.",
+      "mustChange": "status_quo",
+      "storyContent": "Establish Nira Chen in their ordinary world. Show inability to let go of the past in action. Visual motif: controlled environment.",
+      "avoidCliches": [
+        "Waking up to alarm clock",
+        "Mirror exposition",
+        "Voiceover backstory dump"
+      ]
+    },
+    {
+      "name": "setup",
+      "displayName": "Setup / Ordinary World",
+      "percentage": 0.05,
+      "runtimeMinutes": 5,
+      "act": 1,
+      "emotionalValue": 0.42,
+      "purpose": "Establish protagonist's life, flaw, desire, and world rules. Show what's missing.",
+      "mustChange": "character_knowledge",
+      "storyContent": "Reveal what Nira Chen wants (to preserve every memory perfectly) vs needs. Show relationships and daily life. Hint at coming disruption.",
+      "avoidCliches": [
+        "Perfect life about to be disrupted",
+        "Orphan with special destiny",
+        "Workaholic ignoring family"
+      ]
+    },
+    {
+      "name": "inciting_incident",
+      "displayName": "Catalyst / Inciting Incident",
+      "percentage": 0.1,
+      "runtimeMinutes": 10,
+      "act": 1,
+      "emotionalValue": 0.33999999999999997,
+      "purpose": "Event that disrupts status quo and presents the central dramatic question. No going back.",
+      "mustChange": "external_situation",
+      "storyContent": "A system fails catastrophically disrupts status quo. Introduces entropy itself - memories naturally dissolving. Raises question: What is the true nature of entropy itself - memories naturally dissolving?",
+      "avoidCliches": [
+        "Mentor arrives with quest",
+        "Parent dies revealing secret",
+        "Terrorist attack"
+      ]
+    },
+    {
+      "name": "debate",
+      "displayName": "Debate / Refusal of the Call",
+      "percentage": 0.15,
+      "runtimeMinutes": 14,
+      "act": 1,
+      "emotionalValue": 0.3,
+      "purpose": "Protagonist resists change. Shows fear, doubt, or competing priorities. Makes choice harder.",
+      "mustChange": "internal_resistance",
+      "storyContent": "Nira Chen resists because their inability to let go of the past makes them afraid. Cost/benefit weighing. Stakes clarified.",
+      "avoidCliches": [
+        "I'm not the chosen one",
+        "I'm too old/young",
+        "It's too dangerous"
+      ]
+    },
+    {
+      "name": "break_into_two",
+      "displayName": "Break Into Act 2",
+      "percentage": 0.2,
+      "runtimeMinutes": 19,
+      "act": 2,
+      "emotionalValue": 0.3,
+      "purpose": "Protagonist makes active choice to pursue goal. Crosses threshold into new world/situation.",
+      "mustChange": "commitment_level",
+      "storyContent": "Active choice to abandon safety. Cross threshold into unfamiliar social environment. Point of no return.",
+      "avoidCliches": [
+        "Magical portal opens",
+        "Accepts mentor's quest",
+        "Says yes to love interest"
+      ]
+    },
+    {
+      "name": "b_story",
+      "displayName": "B-Story Begins",
+      "percentage": 0.22,
+      "runtimeMinutes": 21,
+      "act": 2,
+      "emotionalValue": 0.3,
+      "purpose": "Introduce relationship/subplot that will teach protagonist the lesson they need (not want).",
+      "mustChange": "relationship_dynamic",
+      "storyContent": "Introduce a symbolic guide who represents theme: The fear of being forgotten vs. the courage to let go. Relationship begins that will teach protagonist what they need.",
+      "avoidCliches": [
+        "Wise mentor with cryptic advice",
+        "Love interest who teaches lesson",
+        "Cute kid who softens heart"
+      ]
+    },
+    {
+      "name": "fun_and_games",
+      "displayName": "Fun & Games / Promise of Premise",
+      "percentage": 0.3,
+      "runtimeMinutes": 29,
+      "act": 2,
+      "emotionalValue": 0.14000000000000004,
+      "purpose": "Deliver on genre promise. Training montages, heist planning, romance blooming. Explore the world.",
+      "mustChange": "skill_or_relationship",
+      "storyContent": "Deliver genre promise: exploration of speculative concepts, world-building. Montages, wins, skill-building. Explore world. Light before darkness.",
+      "avoidCliches": [
+        "Montage without setbacks",
+        "Everything goes perfectly",
+        "No character conflict"
+      ]
+    },
+    {
+      "name": "midpoint",
+      "displayName": "Midpoint (Major Twist)",
+      "percentage": 0.5,
+      "runtimeMinutes": 48,
+      "act": 2,
+      "emotionalValue": -0.9,
+      "purpose": "False victory or false defeat. Stakes raised. Time clock starts. Protagonist goes from reactive to active (or vice versa).",
+      "mustChange": "power_dynamic_or_stakes",
+      "storyContent": "MAJOR TWIST: antagonist springs trap. Stakes raised. Time clock starts. Power dynamic shifts. False victory.",
+      "avoidCliches": [
+        "Villain was alive all along",
+        "Love interest betrays",
+        "MacGuffin was fake"
+      ]
+    },
+    {
+      "name": "bad_guys_close_in",
+      "displayName": "Bad Guys Close In",
+      "percentage": 0.6,
+      "runtimeMinutes": 57,
+      "act": 2,
+      "emotionalValue": -0.42000000000000004,
+      "purpose": "External and internal pressures intensify. If midpoint was victory, things fall apart. Team fractures. Flaw exposed.",
+      "mustChange": "pressure_level",
+      "storyContent": "inability to let go of the past makes things worse. Time pressure intensifies. Team fractures. Resources dwindle. Antagonist gains ground.",
+      "avoidCliches": [
+        "Team argues in hallway",
+        "Betrayal by obvious traitor",
+        "Authorities won't believe them"
+      ]
+    },
+    {
+      "name": "all_is_lost",
+      "displayName": "All Is Lost",
+      "percentage": 0.75,
+      "runtimeMinutes": 71,
+      "act": 2,
+      "emotionalValue": 0.2,
+      "purpose": "Lowest point. Major death (literal or symbolic). Appears goal is impossible. Protagonist defeated.",
+      "mustChange": "hope_or_ally",
+      "storyContent": "Hope extinguished occurs. Goal appears impossible. Lowest emotional point. Everything built in Act 2 collapses.",
+      "avoidCliches": [
+        "Mentor dies on cue",
+        "Hero captured and helpless",
+        "Love interest leaves"
+      ]
+    },
+    {
+      "name": "dark_night",
+      "displayName": "Dark Night of the Soul",
+      "percentage": 0.78,
+      "runtimeMinutes": 74,
+      "act": 2,
+      "emotionalValue": 0.36800000000000016,
+      "purpose": "Protagonist processes loss. Moment of reflection before rebirth. Realizes what they truly need vs. want.",
+      "mustChange": "internal_understanding",
+      "storyContent": "Protagonist processes loss. Realizes what they wanted isn't what they needed. Quiet before rebirth. Theme crystallizes.",
+      "avoidCliches": [
+        "Pep talk from sidekick",
+        "Ghost of mentor appears",
+        "Flashback to childhood"
+      ]
+    },
+    {
+      "name": "break_into_three",
+      "displayName": "Break Into Act 3",
+      "percentage": 0.8,
+      "runtimeMinutes": 76,
+      "act": 3,
+      "emotionalValue": 0.48000000000000026,
+      "purpose": "Synthesis of A and B stories. Protagonist uses lesson learned to forge new solution. Active choice to return.",
+      "mustChange": "strategy_or_approach",
+      "storyContent": "Synthesis: Apply lesson from B-story to A-story problem. New approach: chooses connection over victory. Active choice to return to conflict.",
+      "avoidCliches": [
+        "Suddenly has perfect plan",
+        "Gets exactly what they need",
+        "Deus ex machina"
+      ]
+    },
+    {
+      "name": "finale",
+      "displayName": "Finale (Five-Point Climax)",
+      "percentage": 0.85,
+      "runtimeMinutes": 81,
+      "act": 3,
+      "emotionalValue": 0.7599999999999998,
+      "purpose": "Final confrontation. Five-point structure: (1) gather team, (2) execute plan, (3) high tower surprise, (4) dig deep down, (5) execute new plan.",
+      "mustChange": "central_conflict_resolution",
+      "storyContent": "Five-point climax: (1) Gather resources, (2) Execute plan, (3) Surprise obstacle, (4) Apply theme lesson, (5) Achieve victory that proves transformation.",
+      "avoidCliches": [
+        "Power of friendship wins",
+        "Villain explains plan",
+        "Hero spared by enemy's honor"
+      ]
+    },
+    {
+      "name": "final_image",
+      "displayName": "Final Image",
+      "percentage": 0.98,
+      "runtimeMinutes": 93,
+      "act": 3,
+      "emotionalValue": 0.984,
+      "purpose": "Mirror of opening image showing transformation. New equilibrium. World AFTER the journey.",
+      "mustChange": "world_or_character_state",
+      "storyContent": "Mirror of opening. Show transformation visually. New equilibrium: protagonist in same world but transformed. Callback to opening motif with new meaning.",
+      "avoidCliches": [
+        "Happy family photo",
+        "Sun rises on new world",
+        "Freeze frame high-five"
+      ]
+    }
+  ],
+  "twistMap": [
+    {
+      "type": "false-victory",
+      "name": "False Victory",
+      "payoffBeat": "midpoint or all-is-lost",
+      "setups": [
+        {
+          "type": "fragile-foundation",
+          "beat": "setup",
+          "description": "Nira Chen's victory depends on temporary advantage"
+        },
+        {
+          "type": "hidden-cost",
+          "beat": "debate",
+          "description": "Solution has hidden price: time limit"
+        }
+      ],
+      "payoffDescription": "Apparent success (defeating antagonist) immediately collapses when ally betrays"
+    },
+    {
+      "type": "late-reframe",
+      "name": "Late Reframe",
+      "payoffBeat": "finale or final-image",
+      "setups": [
+        {
+          "type": "ambiguous-detail",
+          "beat": "setup",
+          "description": "Character action interpretable as either love or manipulation"
+        },
+        {
+          "type": "dual-interpretation",
+          "beat": "debate",
+          "description": "Relationship has two possible readings: protective or controlling"
+        },
+        {
+          "type": "unreliable-narrator",
+          "beat": "fun_and_games",
+          "description": "Narrator describes event but consequence doesn't match"
+        }
+      ],
+      "payoffDescription": "Final revelation: story was framed narrative"
+    },
+    {
+      "type": "chekhov-gun",
+      "name": "Chekhov's Gun",
+      "payoffBeat": "finale",
+      "setups": [
+        {
+          "type": "object-introduction",
+          "beat": "setup",
+          "description": "Background detail: locked door mentioned offhand"
+        },
+        {
+          "type": "skill-demonstration",
+          "beat": "debate",
+          "description": "Side character teaches Nira Chen philosophy that seems irrelevant"
+        }
+      ],
+      "payoffDescription": "Early object becomes solution when all else fails"
+    }
+  ],
+  "sceneList": [
+    {
+      "sceneNumber": 1,
+      "percentage": 0,
+      "runtimeMinutes": 0,
+      "location": "symbolic landscape",
+      "timeOfDay": "daytime",
+      "beat": "opening_image",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. environment",
+      "emotionalValue": 0.5,
+      "emotionalDelta": -0.06153846153846154,
+      "charactersPresent": [
+        "protagonist",
+        "ally"
+      ],
+      "visualNote": "use color to signal emotional state"
+    },
+    {
+      "sceneNumber": 2,
+      "percentage": 0.04,
+      "runtimeMinutes": 4,
+      "location": "public space",
+      "timeOfDay": "daytime",
+      "beat": "setup",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. character",
+      "emotionalValue": 0.43846153846153846,
+      "emotionalDelta": -0.06153846153846154,
+      "charactersPresent": [
+        "protagonist"
+      ],
+      "visualNote": "callback to visual motif"
+    },
+    {
+      "sceneNumber": 3,
+      "percentage": 0.08,
+      "runtimeMinutes": 7,
+      "location": "antagonist's domain",
+      "timeOfDay": "morning",
+      "beat": "inciting_incident",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. environment",
+      "emotionalValue": 0.3769230769230769,
+      "emotionalDelta": -0.06153846153846154,
+      "charactersPresent": [
+        "protagonist",
+        "ally"
+      ],
+      "visualNote": "use color to signal emotional state"
+    },
+    {
+      "sceneNumber": 4,
+      "percentage": 0.12,
+      "runtimeMinutes": 11,
+      "location": "antagonist's domain",
+      "timeOfDay": "daytime",
+      "beat": "inciting_incident",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. self",
+      "emotionalValue": 0.3153846153846154,
+      "emotionalDelta": -0.015384615384615385,
+      "charactersPresent": [
+        "protagonist",
+        "ally"
+      ],
+      "visualNote": "emphasize isolation through framing"
+    },
+    {
+      "sceneNumber": 5,
+      "percentage": 0.15,
+      "runtimeMinutes": 15,
+      "location": "protagonist's home",
+      "timeOfDay": "morning",
+      "beat": "debate",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. system",
+      "emotionalValue": 0.3,
+      "emotionalDelta": 0,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "use color to signal emotional state"
+    },
+    {
+      "sceneNumber": 6,
+      "percentage": 0.19,
+      "runtimeMinutes": 18,
+      "location": "public space",
+      "timeOfDay": "morning",
+      "beat": "break_into_two",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. self",
+      "emotionalValue": 0.3,
+      "emotionalDelta": 0,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "emphasize isolation through framing"
+    },
+    {
+      "sceneNumber": 7,
+      "percentage": 0.23,
+      "runtimeMinutes": 22,
+      "location": "hidden location",
+      "timeOfDay": "morning",
+      "beat": "b_story",
+      "purpose": "Establish character/world/conflict",
+      "conflict": "character vs. truth",
+      "emotionalValue": 0.3,
+      "emotionalDelta": -0.06153846153846165,
+      "charactersPresent": [
+        "protagonist",
+        "mentor"
+      ],
+      "visualNote": "symbolic object in frame"
+    },
+    {
+      "sceneNumber": 8,
+      "percentage": 0.27,
+      "runtimeMinutes": 26,
+      "location": "hidden location",
+      "timeOfDay": "daytime",
+      "beat": "fun_and_games",
+      "purpose": "Escalate stakes, build relationships",
+      "conflict": "character vs. environment",
+      "emotionalValue": 0.2384615384615385,
+      "emotionalDelta": -0.12307692307692317,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "callback to visual motif"
+    },
+    {
+      "sceneNumber": 9,
+      "percentage": 0.31,
+      "runtimeMinutes": 29,
+      "location": "protagonist's home",
+      "timeOfDay": "evening",
+      "beat": "fun_and_games",
+      "purpose": "Escalate stakes, build relationships",
+      "conflict": "character vs. character",
+      "emotionalValue": 0.11538461538461534,
+      "emotionalDelta": -0.123076923076923,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "antagonist"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 10,
+      "percentage": 0.35,
+      "runtimeMinutes": 33,
+      "location": "public space",
+      "timeOfDay": "evening",
+      "beat": "fun_and_games",
+      "purpose": "Escalate stakes, build relationships",
+      "conflict": "character vs. truth",
+      "emotionalValue": -0.007692307692307665,
+      "emotionalDelta": -0.15384615384615363,
+      "charactersPresent": [
+        "protagonist",
+        "antagonist"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 11,
+      "percentage": 0.38,
+      "runtimeMinutes": 37,
+      "location": "office/workplace",
+      "timeOfDay": "afternoon",
+      "beat": "fun_and_games",
+      "purpose": "Escalate stakes, build relationships",
+      "conflict": "character vs. system",
+      "emotionalValue": -0.16153846153846166,
+      "emotionalDelta": -0.24615384615384636,
+      "charactersPresent": [
+        "protagonist",
+        "antagonist"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 12,
+      "percentage": 0.42,
+      "runtimeMinutes": 40,
+      "location": "confined space",
+      "timeOfDay": "afternoon",
+      "beat": "midpoint",
+      "purpose": "Escalate stakes, build relationships",
+      "conflict": "character vs. system",
+      "emotionalValue": -0.4076923076923077,
+      "emotionalDelta": -0.24615384615384628,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "antagonist"
+      ],
+      "visualNote": "use color to signal emotional state"
+    },
+    {
+      "sceneNumber": 13,
+      "percentage": 0.46,
+      "runtimeMinutes": 44,
+      "location": "public space",
+      "timeOfDay": "evening",
+      "beat": "midpoint",
+      "purpose": "Escalate stakes, build relationships",
+      "conflict": "character vs. self",
+      "emotionalValue": -0.653846153846154,
+      "emotionalDelta": -0.24615384615384606,
+      "charactersPresent": [
+        "protagonist",
+        "mentor"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 14,
+      "percentage": 0.5,
+      "runtimeMinutes": 48,
+      "location": "protagonist's home",
+      "timeOfDay": "evening",
+      "beat": "midpoint",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. truth",
+      "emotionalValue": -0.9,
+      "emotionalDelta": 0.18461538461538451,
+      "charactersPresent": [
+        "protagonist"
+      ],
+      "visualNote": "symbolic object in frame"
+    },
+    {
+      "sceneNumber": 15,
+      "percentage": 0.54,
+      "runtimeMinutes": 51,
+      "location": "hidden location",
+      "timeOfDay": "afternoon",
+      "beat": "midpoint",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. environment",
+      "emotionalValue": -0.7153846153846155,
+      "emotionalDelta": 0.18461538461538451,
+      "charactersPresent": [
+        "protagonist",
+        "mentor"
+      ],
+      "visualNote": "emphasize isolation through framing"
+    },
+    {
+      "sceneNumber": 16,
+      "percentage": 0.58,
+      "runtimeMinutes": 55,
+      "location": "protagonist's home",
+      "timeOfDay": "evening",
+      "beat": "bad_guys_close_in",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. system",
+      "emotionalValue": -0.530769230769231,
+      "emotionalDelta": 0.18461538461538451,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "callback to visual motif"
+    },
+    {
+      "sceneNumber": 17,
+      "percentage": 0.62,
+      "runtimeMinutes": 58,
+      "location": "symbolic landscape",
+      "timeOfDay": "afternoon",
+      "beat": "bad_guys_close_in",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. character",
+      "emotionalValue": -0.3461538461538459,
+      "emotionalDelta": 0.16153846153846135,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor",
+        "antagonist"
+      ],
+      "visualNote": "callback to visual motif"
+    },
+    {
+      "sceneNumber": 18,
+      "percentage": 0.65,
+      "runtimeMinutes": 62,
+      "location": "symbolic landscape",
+      "timeOfDay": "afternoon",
+      "beat": "bad_guys_close_in",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. self",
+      "emotionalValue": -0.18461538461538457,
+      "emotionalDelta": 0.15384615384615374,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "use color to signal emotional state"
+    },
+    {
+      "sceneNumber": 19,
+      "percentage": 0.69,
+      "runtimeMinutes": 66,
+      "location": "antagonist's domain",
+      "timeOfDay": "evening",
+      "beat": "all_is_lost",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. environment",
+      "emotionalValue": -0.030769230769230826,
+      "emotionalDelta": 0.15384615384615374,
+      "charactersPresent": [
+        "protagonist",
+        "ally"
+      ],
+      "visualNote": "callback to visual motif"
+    },
+    {
+      "sceneNumber": 20,
+      "percentage": 0.73,
+      "runtimeMinutes": 69,
+      "location": "protagonist's home",
+      "timeOfDay": "night",
+      "beat": "all_is_lost",
+      "purpose": "Intensify pressure, expose flaws",
+      "conflict": "character vs. character",
+      "emotionalValue": 0.12307692307692292,
+      "emotionalDelta": 0.1846153846153844,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "antagonist"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 21,
+      "percentage": 0.77,
+      "runtimeMinutes": 73,
+      "location": "hidden location",
+      "timeOfDay": "night",
+      "beat": "dark_night",
+      "purpose": "Resolve conflict, prove transformation",
+      "conflict": "character vs. truth",
+      "emotionalValue": 0.30769230769230793,
+      "emotionalDelta": 0.21538461538461529,
+      "charactersPresent": [
+        "protagonist",
+        "ally"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 22,
+      "percentage": 0.81,
+      "runtimeMinutes": 77,
+      "location": "hidden location",
+      "timeOfDay": "late night",
+      "beat": "break_into_three",
+      "purpose": "Resolve conflict, prove transformation",
+      "conflict": "character vs. self",
+      "emotionalValue": 0.5230769230769232,
+      "emotionalDelta": 0.21538461538461506,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "mirror earlier composition"
+    },
+    {
+      "sceneNumber": 23,
+      "percentage": 0.85,
+      "runtimeMinutes": 80,
+      "location": "protagonist's home",
+      "timeOfDay": "late night",
+      "beat": "finale",
+      "purpose": "Resolve conflict, prove transformation",
+      "conflict": "character vs. environment",
+      "emotionalValue": 0.7384615384615383,
+      "emotionalDelta": 0.1692307692307693,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "mentor"
+      ],
+      "visualNote": "symbolic object in frame"
+    },
+    {
+      "sceneNumber": 24,
+      "percentage": 0.88,
+      "runtimeMinutes": 84,
+      "location": "hidden location",
+      "timeOfDay": "night",
+      "beat": "finale",
+      "purpose": "Resolve conflict, prove transformation",
+      "conflict": "character vs. environment",
+      "emotionalValue": 0.9076923076923076,
+      "emotionalDelta": 0.03076923076923077,
+      "charactersPresent": [
+        "protagonist",
+        "ally",
+        "antagonist"
+      ],
+      "visualNote": "symbolic object in frame"
+    },
+    {
+      "sceneNumber": 25,
+      "percentage": 0.92,
+      "runtimeMinutes": 88,
+      "location": "protagonist's home",
+      "timeOfDay": "night",
+      "beat": "final_image",
+      "purpose": "Resolve conflict, prove transformation",
+      "conflict": "character vs. truth",
+      "emotionalValue": 0.9384615384615385,
+      "emotionalDelta": 0.03076923076923077,
+      "charactersPresent": [
+        "protagonist",
+        "ally"
+      ],
+      "visualNote": "symbolic object in frame"
+    },
+    {
+      "sceneNumber": 26,
+      "percentage": 0.96,
+      "runtimeMinutes": 91,
+      "location": "hidden location",
+      "timeOfDay": "night",
+      "beat": "final_image",
+      "purpose": "Resolve conflict, prove transformation",
+      "conflict": "character vs. self",
+      "emotionalValue": 0.9692307692307692,
+      "emotionalDelta": 0.03076923076923077,
+      "charactersPresent": [
+        "protagonist"
+      ],
+      "visualNote": "emphasize isolation through framing"
+    }
+  ],
+  "visualMotifs": {
+    "primary": "masks (deception, performance)",
+    "secondary": "natural vs artificial",
+    "colorPalette": "Warm, saturated primaries; optimistic blues and golds",
+    "recurringSymbols": [
+      "key",
+      "song/music",
+      "technology"
+    ],
+    "cinematicStyle": "Bright, saturated colors; expressive character animation; visual comedy; magical realism",
+    "openingClosingMirror": "Opening shows ignorance; Closing shows freedom"
+  },
+  "safetyRails": {
+    "avoidCliches": [
+      "Overtly sentimental music cues",
+      "Cute sidekick selling toys",
+      "Villain redemption via hug"
+    ],
+    "characterMotivationChecks": [
+      "Every character action must be motivated by want/need/fear",
+      "No convenient personality changes without setup",
+      "Antagonist must have coherent worldview, not just evil"
+    ],
+    "causeEffectLinks": [
+      "Every major event must be caused by character choice or prior setup",
+      "No deus ex machina solutions",
+      "Protagonist must drive their own climax"
+    ],
+    "thematicCoherence": [
+      "Every scene must relate to theme: The fear of being forgotten vs. the courage to let go",
+      "B-story must illuminate A-story thematically",
+      "Ending must answer thematic question posed in setup"
+    ],
+    "twistIntegrity": [
+      "Every twist must have minimum 2 setups",
+      "Setups must be visible on rewatch but not obvious on first viewing",
+      "No information withheld from audience that protagonist has access to"
+    ],
+    "emotionalCurveAlignment": [
+      "Scene emotional deltas must match intended emotional curve",
+      "Target emotional arc: man-in-hole",
+      "No tonal whiplash without narrative justification"
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Story Generator Input Configuration",
+  "type": "object",
+  "required": [
+    "emotional_curve",
+    "genre_mask",
+    "theme",
+    "protagonist_flaw"
+  ],
+  "properties": {
+    "emotional_curve": {
+      "type": "string",
+      "enum": [
+        "man-in-hole",
+        "icarus",
+        "cinderella",
+        "oedipus",
+        "kafkaesque",
+        "heroes-journey",
+        "riches-to-rags-to-riches",
+        "circular-irony"
+      ],
+      "description": "The macro emotional arc shape for the story"
+    },
+    "curve_modifiers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["false-peak", "double-dip", "late-reframe", "abrupt-end", "mirage-solution"]
+      },
+      "description": "Modifiers to apply to the base emotional curve"
+    },
+    "studio_flavor": {
+      "type": "string",
+      "enum": ["pixar", "dreamworks", "a24", "universal"],
+      "default": "universal",
+      "description": "Studio aesthetic and storytelling style"
+    },
+    "genre_mask": {
+      "type": "string",
+      "enum": [
+        "drama", "comedy", "thriller", "horror", "scifi", "fantasy",
+        "romance", "action", "adventure", "mystery", "psychological-horror",
+        "dark-comedy", "biographical", "crime", "war", "family"
+      ],
+      "description": "Primary genre"
+    },
+    "target_audience": {
+      "type": "string",
+      "enum": ["family", "general", "mature"],
+      "default": "general"
+    },
+    "stakes": {
+      "type": "string",
+      "description": "What the protagonist stands to lose"
+    },
+    "theme": {
+      "type": "string",
+      "description": "Central thematic question or exploration"
+    },
+    "protagonist_name": {
+      "type": "string"
+    },
+    "protagonist_age": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "protagonist_role": {
+      "type": "string"
+    },
+    "protagonist_flaw": {
+      "type": "string",
+      "description": "Core character flaw that drives the story"
+    },
+    "protagonist_want": {
+      "type": "string",
+      "description": "External goal (surface desire)"
+    },
+    "protagonist_need": {
+      "type": "string",
+      "description": "Internal need (deep transformation required)"
+    },
+    "protagonist_skills": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "antagonist_name": {
+      "type": "string"
+    },
+    "antagonist_force": {
+      "type": "string",
+      "description": "What opposes the protagonist"
+    },
+    "mentor_name": {
+      "type": "string"
+    },
+    "ally_name": {
+      "type": "string"
+    },
+    "twist_mechanics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["false-victory", "midpoint-reversal", "late-reframe", "dramatic-irony", "chekhov-gun"]
+      }
+    },
+    "ending_mode": {
+      "type": "string",
+      "description": "How the story resolves"
+    },
+    "runtime_minutes": {
+      "type": "integer",
+      "minimum": 60,
+      "maximum": 240,
+      "default": 110
+    },
+    "visual_keywords": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "avoid_themes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "seed": {
+      "type": "integer",
+      "description": "Random seed for deterministic generation",
+      "default": 42
+    }
+  }
+}
